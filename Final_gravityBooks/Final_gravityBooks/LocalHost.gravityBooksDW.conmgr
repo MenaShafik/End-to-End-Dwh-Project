@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="LocalHost.gravityBooksDW"
+  DTS:DTSID="{C7FB8E14-2247-47C4-917D-16512CD188CA}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=.;Initial Catalog=gravityBooksDW;Provider=SQLOLEDB.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Final_gravityBooks-{C7FB8E14-2247-47C4-917D-16512CD188CA}LocalHost.gravityBooksDW;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
